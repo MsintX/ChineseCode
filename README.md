@@ -1,6 +1,8 @@
 > 部分宏依赖C++ 20支持，标准版本不建议低于20，否则可能导致编译器报错/无法使用部分宏
 > 引入该文件可能造成全局污染（define并不会被包含在命名空间） 请谨慎include。
 
+> 项目地址从2026/9/25起由chinese-code更名为ChineseCode，望周知
+
 <p align="center">
 <img src="https://cdn.phototourl.com/free/2026-08-07-a4024ebb-a0ef-4509-823d-c323464b7f07.png" width="150" alt="Logo"/>
 </p>
