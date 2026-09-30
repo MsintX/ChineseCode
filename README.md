@@ -11,13 +11,13 @@
 
 # ChineseCode
 
-[![GitHub release (latest by date)](https://img.shields.io/github/v/release/MsintX/chinese-code)](https://github.com/MsintX/chinese-code/releases) ![GitHub Release Date](https://img.shields.io/github/release-date/MsintX/chinese-code) 
-![GitHub All Releases](https://img.shields.io/github/downloads/MsintX/chinese-code/total) 
-![GitHub stars](https://img.shields.io/github/stars/MsintX/chinese-code?style=flat) 
-![GitHub forks](https://img.shields.io/github/forks/MsintX/chinese-code)
-![GitHub issues](https://img.shields.io/github/issues/MsintX/chinese-code)
-![GitHub license](https://img.shields.io/github/license/MsintX/chinese-code)
-![GitHub last commit](https://img.shields.io/github/last-commit/MsintX/chinese-code)
+[![GitHub release (latest by date)](https://img.shields.io/github/v/release/MsintX/ChineseCode)](https://github.com/MsintX/ChineseCode/releases) ![GitHub Release Date](https://img.shields.io/github/release-date/MsintX/ChineseCode) 
+![GitHub All Releases](https://img.shields.io/github/downloads/MsintX/ChineseCode/total) 
+![GitHub stars](https://img.shields.io/github/stars/MsintX/ChineseCode?style=flat) 
+![GitHub forks](https://img.shields.io/github/forks/MsintX/ChineseCode)
+![GitHub issues](https://img.shields.io/github/issues/MsintX/ChineseCode)
+![GitHub license](https://img.shields.io/github/license/MsintX/ChineseCode)
+![GitHub last commit](https://img.shields.io/github/last-commit/MsintX/ChineseCode)
 
 `ChineseCode.hpp`是一个使用宏和模板函数实现中文编程的头文件。
 
